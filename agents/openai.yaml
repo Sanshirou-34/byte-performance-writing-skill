@@ -1,0 +1,4 @@
+interface:
+  display_name: "字节绩效写作"
+  short_description: "基于项目证据完成重点产出、自评、字节范与360环评写作"
+  default_prompt: "Use $byte-performance-writing to turn my project evidence into a calibrated performance review draft."
