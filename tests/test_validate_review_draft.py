@@ -30,6 +30,13 @@ VALID_DRAFT = """\
 - [x] 已完成。
 """
 
+VALID_MANAGER_DRAFT = VALID_DRAFT.replace(
+    "## 360° 环评\n### 同事\n业务产出：M+\n字节范：M",
+    "## Part 1｜同事 360° 环评\n### 同事\n业务产出：M+\n字节范：M\n"
+    "## Part 2｜直属上级 360° 环评\n### 上级\n"
+    "业务产出：M+\n字节范：M+\n领导力原则：M+",
+)
+
 
 class ValidatorTest(unittest.TestCase):
     def test_valid_draft(self):
@@ -45,6 +52,9 @@ class ValidatorTest(unittest.TestCase):
     def test_no_improvement_is_allowed(self):
         draft = VALID_DRAFT.replace("1. 当前差距；下一步验证。", "暂无明确待改进项。")
         self.assertEqual(VALIDATOR.validate(draft), [])
+
+    def test_peer_and_manager_parts_are_valid(self):
+        self.assertEqual(VALIDATOR.validate(VALID_MANAGER_DRAFT), [])
 
 
 if __name__ == "__main__":

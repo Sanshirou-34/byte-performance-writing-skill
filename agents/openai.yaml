@@ -1,4 +1,4 @@
 interface:
   display_name: "字节绩效写作"
-  short_description: "按目标表单将项目证据转成可校准、可直接粘贴的绩效文案"
-  default_prompt: "Use $byte-performance-writing to identify my target review fields, verify evidence and attribution, confirm scores, and produce both an analysis draft and paste-ready copy."
+  short_description: "按证据撰写自评、同事与直属上级360，并校准领导力原则"
+  default_prompt: "Use $byte-performance-writing to verify attribution, calibrate business, ByteStyle, and leadership scores, and produce paste-ready performance review copy."
